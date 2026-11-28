@@ -2,6 +2,7 @@ name: Bug report
 description: Something is broken or behaves wrong
 title: "[Bug]: "
 labels: ["type: bug"]
+projects: ["w1r3dh4ck3r/2"]
 body:
   - type: textarea
     id: what
